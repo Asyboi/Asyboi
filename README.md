@@ -3,4 +3,4 @@
 
 - Contact: **aslanwang187@gmail.com**
 - LinkedIn: [aslanwang](https://www.linkedin.com/in/aslanwang/)
-- Resume: [resume](https://github.com/Asyboi/resume/blob/main/Aslan_Wang_Resume.pdf)
+- Resume: [resume](https://resume-coral-theta-24.vercel.app/)
